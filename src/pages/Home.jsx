@@ -5,38 +5,20 @@ const Home = () => {
 	return (
 		<div className='main'>
 			<Section
-				redirection={'simulator'}
-				top={'90%'}
-				left={'10%'}
-				background={'green'}
-			>Simulator</Section>
-
-			<Separator />
-
-			<Section
-				redirection={'particules'}
+				redirection={'particle-simulation'}
 				top={'85%'}
 				left={'100%'}
 				background={'orange'}
-			>Particules</Section>
+			>Particle Simulation</Section>
 
 			<Separator />
 
 			<Section
-				redirection={'tests'}
-				top={'0'}
-				left={'0'}
-				background={'blue'}
-			>Tests</Section>
-
-			<Separator />
-
-			<Section
-				redirection={'old'}
-				top={'2rem'}
-				left={'100%'}
-				background={'purple'}
-			>Old</Section>
+				redirection={'flight'}
+				top={'90%'}
+				left={'10%'}
+				background={'green'}
+			>Flight</Section>
 
 			<Separator />
 
@@ -46,6 +28,24 @@ const Home = () => {
 				left={'50%'}
 				background={'gray'}
 			>Messages</Section>
+
+			<Separator />
+
+			<Section
+				redirection={'playground'}
+				top={'0'}
+				left={'0'}
+				background={'blue'}
+			>Playground</Section>
+
+			<Separator />
+
+			<Section
+				redirection={'flappy-bird'}
+				top={'2rem'}
+				left={'100%'}
+				background={'purple'}
+			>Flappy-bird</Section>
 		</div>
 	)
 }

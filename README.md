@@ -2,10 +2,10 @@
 
 ## Overview
 
-This project is my first portfolio, available at [`https://pifpafdeluxe.fr/`](https://pifpafdeluxe.fr/).
+This project is my first portfolio, available at [`https://portfolio-v1.pifpafdeluxe.fr/`](https://portfolio-v1.pifpafdeluxe.fr/).
 
 Its purpose is to redirect visitors to other websites I have created, which can be found listed here. \
-Note that not all of them have a dedicated GitHub repository, as I believe some do not warrant one.
+Every project that you will be redirected at has its own repository on my GitHub, enjoy!
 
 It is built with React and Vite, and can be run locally with:
 ```bash
