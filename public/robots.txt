@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://portfolio-v1.alexis-larose.com/sitemap.xml
+Host: https://portfolio-v1.alexis-larose.com
